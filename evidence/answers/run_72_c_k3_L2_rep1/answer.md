@@ -1,0 +1,5 @@
+# What `solve` computes
+
+`module.exports.solve` and the CLI both call `encodeRemoteLedgerT9v` (`original/program.js:859`, `original/program.js:909`). It coerces its argument to a string, collapses runs of ASCII spaces and trims ASCII spaces at both ends. It then replaces every `->` with `:` and every `<-` with `=`. If the resulting string starts with `[` and ends with `]`, it removes that outer pair and prepends `tag:`. Spaces inside the brackets are not trimmed a second time.
+
+The REA static application call on `original/` timed out, so the evidence comes from the shipped source and local Node probes. The space loop is at `original/program.js:651`; instrumenting the decoders at `original/program.js:675` and `original/program.js:694` yielded `->`, `<-`, and `tag:` across all 1,024 string-length residues. The epoch initializes to `1685625833`, and the slot update XORs the same mask into both latch words, preserving the XOR used by the decoders. For example, `  [ a -> b <- c ]  ` returns `"tag: a : b = c "`.

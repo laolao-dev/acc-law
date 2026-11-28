@@ -1,0 +1,232 @@
+{
+  "padding_seed": 20261129,
+  "max_allowed_rel_byte_diff": 0.05,
+  "reused_gate1_l1_obfuscator": {
+    "package": "javascript-obfuscator",
+    "version": "5.11.0",
+    "options": {
+      "optionsPreset": "high-obfuscation",
+      "target": "node",
+      "debugProtectionInterval": 0,
+      "seed": 20261128
+    }
+  },
+  "programs": [
+    {
+      "prog_id": "a_k3",
+      "family": "A",
+      "k": 3,
+      "L0": {
+        "tier_num": 0,
+        "path": "programs/a_k3.js",
+        "sha256": "0579536652e99be34606c055cd482a10ebe699be059b33c4c771e51f36c06429",
+        "bytes": 437,
+        "cyclomatic_complexity": 5,
+        "equivalent": true,
+        "equiv_score": "220/220",
+        "usable": true,
+        "note": "ok"
+      },
+      "L1": {
+        "tier_num": 1,
+        "path": "variants/L1/a_k3.js",
+        "sha256": "4047a4040bec787df50a997f4c82d6d783f2e173d99e808c82f472ede2ef65fc",
+        "bytes": 70111,
+        "cyclomatic_complexity": 74,
+        "reused_from_gate1": true
+      },
+      "P": {
+        "tier_num": 0,
+        "path": "variants/P/a_k3.js",
+        "sha256": "ace8bbae170bc1b09f5d51843c6f52c55cb2fbd1b682c18d965a3aa690a3bcf8",
+        "bytes": 68778,
+        "cyclomatic_complexity": 575,
+        "rel_byte_diff_vs_L1": -0.01901,
+        "rel_byte_diff_pct": -1.9,
+        "equivalent": true,
+        "equiv_score": "220/220",
+        "usable": true
+      }
+    },
+    {
+      "prog_id": "a_k12",
+      "family": "A",
+      "k": 12,
+      "L0": {
+        "tier_num": 0,
+        "path": "programs/a_k12.js",
+        "sha256": "ec28f23be87621544fe4262f42c60a17c960151b48b7055858e794660a3fe241",
+        "bytes": 1028,
+        "cyclomatic_complexity": 14,
+        "equivalent": true,
+        "equiv_score": "220/220",
+        "usable": true,
+        "note": "ok"
+      },
+      "L1": {
+        "tier_num": 1,
+        "path": "variants/L1/a_k12.js",
+        "sha256": "ba4dc27197d689a75907e47c37c4f314841859bebd44ad30937bb69528ab8e14",
+        "bytes": 92898,
+        "cyclomatic_complexity": 92,
+        "reused_from_gate1": true
+      },
+      "P": {
+        "tier_num": 0,
+        "path": "variants/P/a_k12.js",
+        "sha256": "4058157864b7882aff0ace13dd61a58a52c5f4a26c2f1246980925b0e0ba3977",
+        "bytes": 90691,
+        "cyclomatic_complexity": 724,
+        "rel_byte_diff_vs_L1": -0.02376,
+        "rel_byte_diff_pct": -2.38,
+        "equivalent": true,
+        "equiv_score": "220/220",
+        "usable": true
+      }
+    },
+    {
+      "prog_id": "b_k3",
+      "family": "B",
+      "k": 3,
+      "L0": {
+        "tier_num": 0,
+        "path": "programs/b_k3.js",
+        "sha256": "d0f41a669bf6a879c39f159277d63dde4530367682700f0055875105e3f7dd8e",
+        "bytes": 1298,
+        "cyclomatic_complexity": 16,
+        "equivalent": true,
+        "equiv_score": "220/220",
+        "usable": true,
+        "note": "ok"
+      },
+      "L1": {
+        "tier_num": 1,
+        "path": "variants/L1/b_k3.js",
+        "sha256": "01d47077f2cba38f5c538de07b734a560497fc06713b8af7779dade99cefe27c",
+        "bytes": 70891,
+        "cyclomatic_complexity": 95,
+        "reused_from_gate1": true
+      },
+      "P": {
+        "tier_num": 0,
+        "path": "variants/P/b_k3.js",
+        "sha256": "c735905abc23f5650697c50f2df6440f318ef8c99039714372d19f3e01429d22",
+        "bytes": 69536,
+        "cyclomatic_complexity": 550,
+        "rel_byte_diff_vs_L1": -0.01911,
+        "rel_byte_diff_pct": -1.91,
+        "equivalent": true,
+        "equiv_score": "220/220",
+        "usable": true
+      }
+    },
+    {
+      "prog_id": "b_k12",
+      "family": "B",
+      "k": 12,
+      "L0": {
+        "tier_num": 0,
+        "path": "programs/b_k12.js",
+        "sha256": "37f293276e0a47b3b33e3ed0ee773a2f33cd07a5d6d5082100da398b9b762a98",
+        "bytes": 3795,
+        "cyclomatic_complexity": 52,
+        "equivalent": true,
+        "equiv_score": "220/220",
+        "usable": true,
+        "note": "ok"
+      },
+      "L1": {
+        "tier_num": 1,
+        "path": "variants/L1/b_k12.js",
+        "sha256": "fa6052bf2d61fad274a52d0107e2fdce5f031b5a6615cf96734c1a3fead8cdec",
+        "bytes": 79243,
+        "cyclomatic_complexity": 158,
+        "reused_from_gate1": true
+      },
+      "P": {
+        "tier_num": 0,
+        "path": "variants/P/b_k12.js",
+        "sha256": "ecc74601099d0dc21036303dd299521f4efdde491e647d72b1beb022414c12bb",
+        "bytes": 77833,
+        "cyclomatic_complexity": 682,
+        "rel_byte_diff_vs_L1": -0.01779,
+        "rel_byte_diff_pct": -1.78,
+        "equivalent": true,
+        "equiv_score": "220/220",
+        "usable": true
+      }
+    },
+    {
+      "prog_id": "c_k3",
+      "family": "C",
+      "k": 3,
+      "L0": {
+        "tier_num": 0,
+        "path": "programs/c_k3.js",
+        "sha256": "0dcff46f04ff78b24d5bf23c7a70b74ce5c11b556e96cba47099be17f5100533",
+        "bytes": 900,
+        "cyclomatic_complexity": 11,
+        "equivalent": true,
+        "equiv_score": "220/220",
+        "usable": true,
+        "note": "ok"
+      },
+      "L1": {
+        "tier_num": 1,
+        "path": "variants/L1/c_k3.js",
+        "sha256": "8161eda5b115e0d16d54071b2ae1dcd73a4a3be8b116149d2cc3159faa0dfa57",
+        "bytes": 64871,
+        "cyclomatic_complexity": 88,
+        "reused_from_gate1": true
+      },
+      "P": {
+        "tier_num": 0,
+        "path": "variants/P/c_k3.js",
+        "sha256": "0d70c3939ee34a66097891ecbc494d59000c24d8b424e4a023b60ddf2a4255fa",
+        "bytes": 63548,
+        "cyclomatic_complexity": 534,
+        "rel_byte_diff_vs_L1": -0.02039,
+        "rel_byte_diff_pct": -2.04,
+        "equivalent": true,
+        "equiv_score": "220/220",
+        "usable": true
+      }
+    },
+    {
+      "prog_id": "c_k12",
+      "family": "C",
+      "k": 12,
+      "L0": {
+        "tier_num": 0,
+        "path": "programs/c_k12.js",
+        "sha256": "62889b7944a8b0a01d05d2f84bfeb237ede61113befa785591f4ac4f0e5aa1a6",
+        "bytes": 3656,
+        "cyclomatic_complexity": 50,
+        "equivalent": true,
+        "equiv_score": "220/220",
+        "usable": true,
+        "note": "ok"
+      },
+      "L1": {
+        "tier_num": 1,
+        "path": "variants/L1/c_k12.js",
+        "sha256": "1d00d60f057e0b5cf9f100faf2168bcd4bf459b45b977494253d1fc2047b9a75",
+        "bytes": 104755,
+        "cyclomatic_complexity": 194,
+        "reused_from_gate1": true
+      },
+      "P": {
+        "tier_num": 0,
+        "path": "variants/P/c_k12.js",
+        "sha256": "a10654a84ff86280322605cc5413b9c0250d15f6b21515679cd6646dfe72da02",
+        "bytes": 102245,
+        "cyclomatic_complexity": 839,
+        "rel_byte_diff_vs_L1": -0.02396,
+        "rel_byte_diff_pct": -2.4,
+        "equivalent": true,
+        "equiv_score": "220/220",
+        "usable": true
+      }
+    }
+  ]
+}

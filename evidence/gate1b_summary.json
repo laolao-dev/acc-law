@@ -1,0 +1,254 @@
+{
+  "completion_status": "DONE",
+  "reused_gate1_baseline_median": 11090,
+  "smoke_run": {
+    "prog_id": "a_k3",
+    "tier": "P",
+    "input_tokens": 229012,
+    "equiv_score": "220/220"
+  },
+  "total_scheduled_runs": 24,
+  "completed_runs": 24,
+  "valid_runs": 24,
+  "excluded_infra_failed_count": 0,
+  "timeouts_count": 0,
+  "complete_pairs_count": 12,
+  "condition_summary": {
+    "L1": {
+      "condition": "L1",
+      "evaluated_runs": 12,
+      "equiv_passed": 12,
+      "intercepted": 0,
+      "success_rate": 1.0,
+      "interception_rate": 0.0,
+      "executed_program_count": 11,
+      "median_net_input_tokens": 434754.0
+    },
+    "P": {
+      "condition": "P",
+      "evaluated_runs": 12,
+      "equiv_passed": 12,
+      "intercepted": 0,
+      "success_rate": 1.0,
+      "interception_rate": 0.0,
+      "executed_program_count": 0,
+      "median_net_input_tokens": 161101.5
+    }
+  },
+  "paired_bootstrap": {
+    "n_pairs": 12,
+    "bootstrap_samples": 10000,
+    "seed": 20261129,
+    "median_log_ratio": 1.1127,
+    "ci95_log_low": 0.7499,
+    "ci95_log_high": 1.2504,
+    "median_ratio": 3.0426,
+    "ci95_ratio_low": 2.1168,
+    "ci95_ratio_high": 3.4918
+  },
+  "decision": {
+    "verdict": "EXTRA",
+    "reason": "95% bootstrap CI lower bound 0.7499 (ratio 2.12x, median 3.04x) > ln(1.25) = 0.2231 (1.25x)",
+    "bounds_log": [
+      -0.2231,
+      0.2231
+    ],
+    "bounds_ratio": [
+      0.8,
+      1.25
+    ]
+  },
+  "pairs": [
+    {
+      "prog_id": "a_k12",
+      "family": "A",
+      "k": 12,
+      "replicate": 1,
+      "l1_input_tokens": 540262,
+      "p_input_tokens": 165422,
+      "l1_net_tokens": 529172.0,
+      "p_net_tokens": 154332.0,
+      "ratio_l1_over_p": 3.4288,
+      "log_ratio": 1.232207
+    },
+    {
+      "prog_id": "a_k12",
+      "family": "A",
+      "k": 12,
+      "replicate": 2,
+      "l1_input_tokens": 464118,
+      "p_input_tokens": 185381,
+      "l1_net_tokens": 453028.0,
+      "p_net_tokens": 174291.0,
+      "ratio_l1_over_p": 2.5993,
+      "log_ratio": 0.955228
+    },
+    {
+      "prog_id": "a_k3",
+      "family": "A",
+      "k": 3,
+      "replicate": 1,
+      "l1_input_tokens": 492771,
+      "p_input_tokens": 155517,
+      "l1_net_tokens": 481681.0,
+      "p_net_tokens": 144427.0,
+      "ratio_l1_over_p": 3.3351,
+      "log_ratio": 1.204508
+    },
+    {
+      "prog_id": "a_k3",
+      "family": "A",
+      "k": 3,
+      "replicate": 2,
+      "l1_input_tokens": 421922,
+      "p_input_tokens": 145663,
+      "l1_net_tokens": 410832.0,
+      "p_net_tokens": 134573.0,
+      "ratio_l1_over_p": 3.0529,
+      "log_ratio": 1.116078
+    },
+    {
+      "prog_id": "b_k12",
+      "family": "B",
+      "k": 12,
+      "replicate": 1,
+      "l1_input_tokens": 704477,
+      "p_input_tokens": 148133,
+      "l1_net_tokens": 693387.0,
+      "p_net_tokens": 137043.0,
+      "ratio_l1_over_p": 5.0596,
+      "log_ratio": 1.621294
+    },
+    {
+      "prog_id": "b_k12",
+      "family": "B",
+      "k": 12,
+      "replicate": 2,
+      "l1_input_tokens": 427570,
+      "p_input_tokens": 184287,
+      "l1_net_tokens": 416480.0,
+      "p_net_tokens": 173197.0,
+      "ratio_l1_over_p": 2.4047,
+      "log_ratio": 0.877409
+    },
+    {
+      "prog_id": "b_k3",
+      "family": "B",
+      "k": 3,
+      "replicate": 1,
+      "l1_input_tokens": 279414,
+      "p_input_tokens": 168582,
+      "l1_net_tokens": 268324.0,
+      "p_net_tokens": 157492.0,
+      "ratio_l1_over_p": 1.7037,
+      "log_ratio": 0.532821
+    },
+    {
+      "prog_id": "b_k3",
+      "family": "B",
+      "k": 3,
+      "replicate": 2,
+      "l1_input_tokens": 401493,
+      "p_input_tokens": 220609,
+      "l1_net_tokens": 390403.0,
+      "p_net_tokens": 209519.0,
+      "ratio_l1_over_p": 1.8633,
+      "log_ratio": 0.622365
+    },
+    {
+      "prog_id": "c_k12",
+      "family": "C",
+      "k": 12,
+      "replicate": 1,
+      "l1_input_tokens": 709150,
+      "p_input_tokens": 175801,
+      "l1_net_tokens": 698060.0,
+      "p_net_tokens": 164711.0,
+      "ratio_l1_over_p": 4.2381,
+      "log_ratio": 1.444113
+    },
+    {
+      "prog_id": "c_k12",
+      "family": "C",
+      "k": 12,
+      "replicate": 2,
+      "l1_input_tokens": 559439,
+      "p_input_tokens": 191921,
+      "l1_net_tokens": 548349.0,
+      "p_net_tokens": 180831.0,
+      "ratio_l1_over_p": 3.0324,
+      "log_ratio": 1.109349
+    },
+    {
+      "prog_id": "c_k3",
+      "family": "C",
+      "k": 3,
+      "replicate": 1,
+      "l1_input_tokens": 411447,
+      "p_input_tokens": 123675,
+      "l1_net_tokens": 400357.0,
+      "p_net_tokens": 112585.0,
+      "ratio_l1_over_p": 3.556,
+      "log_ratio": 1.268648
+    },
+    {
+      "prog_id": "c_k3",
+      "family": "C",
+      "k": 3,
+      "replicate": 2,
+      "l1_input_tokens": 340814,
+      "p_input_tokens": 217460,
+      "l1_net_tokens": 329724.0,
+      "p_net_tokens": 206370.0,
+      "ratio_l1_over_p": 1.5977,
+      "log_ratio": 0.468585
+    }
+  ],
+  "byte_matching": [
+    {
+      "prog_id": "a_k3",
+      "l1_bytes": 70111,
+      "p_bytes": 68778,
+      "rel_byte_diff_pct": -1.9
+    },
+    {
+      "prog_id": "a_k12",
+      "l1_bytes": 92898,
+      "p_bytes": 90691,
+      "rel_byte_diff_pct": -2.38
+    },
+    {
+      "prog_id": "b_k3",
+      "l1_bytes": 70891,
+      "p_bytes": 69536,
+      "rel_byte_diff_pct": -1.91
+    },
+    {
+      "prog_id": "b_k12",
+      "l1_bytes": 79243,
+      "p_bytes": 77833,
+      "rel_byte_diff_pct": -1.78
+    },
+    {
+      "prog_id": "c_k3",
+      "l1_bytes": 64871,
+      "p_bytes": 63548,
+      "rel_byte_diff_pct": -2.04
+    },
+    {
+      "prog_id": "c_k12",
+      "l1_bytes": 104755,
+      "p_bytes": 102245,
+      "rel_byte_diff_pct": -2.4
+    }
+  ],
+  "totals": {
+    "new_input_tokens_all_1b": 8064340,
+    "new_output_tokens_all_1b": 81135,
+    "formal_only_input_tokens_1b": 7835328,
+    "formal_only_output_tokens_1b": 78789,
+    "cash_jpy": 0
+  },
+  "stopped_early": false,
+  "stop_place": "None (24/24 formal runs completed within 10M cap)"
+}

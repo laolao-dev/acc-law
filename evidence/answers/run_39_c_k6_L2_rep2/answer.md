@@ -1,0 +1,5 @@
+# What `solve` computes
+
+`original/program.js:953` calls `evaluateNodeForFrozenS98`, which is also exported as `solve` at line 1002. The function returns a normalized string: it collapses and trims literal ASCII spaces, replaces `->` with `:` and `<-` with `=`, changes enclosing brackets to a `tag:` prefix, prefixes ASCII digit-only space-delimited tokens with `#` after stripping leading zeros, caps identical lowercase ASCII letter runs at two, and swaps the exact tokens `true` and `yes`. Order matters: `[000]` becomes `tag:000`, but `[ 000 ]` becomes `tag: #0 `.
+
+REA's application analysis timed out. Direct inspection and a local probe of lines 645–797 showed that the argument-dependent seed terms only affect bits 8 and above, and the cursor update XORs the same mask into both latch words, preserving their XOR. Evaluating the inline decoders across all 1,024 string-length seed variants exposed the literal replacements. The numeric and repeat predicates reduce to ASCII ranges 48–57 and 97–122.

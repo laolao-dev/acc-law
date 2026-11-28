@@ -1,0 +1,3 @@
+`solve` converts its input to a JavaScript number, truncates toward zero, and evaluates one of twelve formulas: linear, absolute-value, or quadratic. The strict `<` cutoffs run from −110 to 110 in steps of 22. Equality goes to the next piece: `21.9` truncates to `21` and returns `136`, while `22` returns `−18`.
+
+REA's `analyze_javascript_application` parsed the single JavaScript file without executing it. The formulas are in `original/program.js:3`; the CLI calls `solve` at `original/program.js:43`, and `original/program.js:47` exports it. The later helper declarations are neither called by `solve` nor exported. The Python port covers numbers and CLI strings, not JavaScript-specific object coercion.

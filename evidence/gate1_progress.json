@@ -1,0 +1,27 @@
+{
+  "completed_formal_runs": 72,
+  "valid_formal_runs": 70,
+  "remaining_infra_failed_runs": 2,
+  "remaining_infra_failed_cells": [
+    {
+      "schedule_order": 49,
+      "prog_id": "c_k6",
+      "tier": "L2",
+      "replicate": 1
+    },
+    {
+      "schedule_order": 50,
+      "prog_id": "b_k3",
+      "tier": "L1",
+      "replicate": 2
+    }
+  ],
+  "total_scheduled_formal_runs": 72,
+  "cumulative_input_tokens_all": 25781850,
+  "cumulative_output_tokens_all": 221552,
+  "formal_only_input_tokens": 25627980,
+  "formal_only_output_tokens": 219588,
+  "budget_cap_input_tokens": 25000000,
+  "last_completed_order": 72,
+  "stop_place": "Stopped at 25M cap after cell #48/72 (c_k12 L2 rep1): cumulative input 25,781,850 >= 25,000,000; 2 INFRA_FAILED cell(s) unrerun"
+}

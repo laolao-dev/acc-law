@@ -1,0 +1,13 @@
+{
+  "status": "DONE",
+  "completed_formal_runs": 24,
+  "valid_formal_runs": 24,
+  "total_scheduled_formal_runs": 24,
+  "new_input_tokens_all_1b": 8064340,
+  "new_output_tokens_all_1b": 81135,
+  "formal_only_input_tokens_1b": 7835328,
+  "formal_only_output_tokens_1b": 78789,
+  "budget_cap_input_tokens": 10000000,
+  "stopped_early": false,
+  "stop_place": "None (24/24 formal runs completed within 10M cap)"
+}

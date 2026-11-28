@@ -1,0 +1,5 @@
+# What `solve` computes
+
+`solve` starts in state 0 with count 0. It reads the input left to right and runs a 12-state machine: each lowercase `a`, `b`, or `c` selects a new state and a signed change to the count based on the current state. All other characters leave both values unchanged. It returns the final `state` and `count`. The Python function matches the JavaScript command-line string interface.
+
+REA's `analyze_javascript_application` parsed `original/program.js` without executing it (evidence `ev_cb8eccc9953de3cac2213e68cba0ce733842d18ca03cd2fc7eae10e06ae1a70b`). The graph did not resolve the obfuscated lookups, and source recovery was unavailable because Wakaru was not installed. Resolving the string table separately exposed the output keys and the character loop. The switch labels evaluate to 0–11; probing the isolated loop for each state and symbol gave the transition table in `answer.py`. For example, `abc` follows 0 → 1 → 3 → 2 with changes +1, 0, −1. Twelve `a` characters return to state 0 with count 78.

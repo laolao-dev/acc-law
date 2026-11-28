@@ -1,0 +1,5 @@
+`module.exports` (`original/program.js:871`) exposes `deriveFrozenCursorView843q8` as `solve`. The function (`original/program.js:646`) converts its input with JavaScript `String`, adds 1 for each lowercase `a`, adds 2 for each `b`, and subtracts 1 for each `c`. All other characters are ignored. The returned `state` is initialized to zero and never reassigned. For example, `solve("abcc")` returns `{"state": 0, "count": 1}`.
+
+The cursor helper mutates a private buffer, but its return value is discarded and the counting loop never reads the buffer. The loaded epoch is odd, and the input-dependent XOR leaves its low bits unchanged. XOR with 44 also preserves oddness, so the optional branch tests an odd square, which is 1 modulo 8, not 0. The Python port reproduces the returned value for JSON-like inputs, not the private buffer mutations. Numbers contribute zero regardless of their JavaScript string formatting.
+
+REA source recovery reported that Wakaru was unavailable, and REA application graph analysis timed out. Direct source tracing established the computation, and all 11 comparison cases matched the JavaScript export.

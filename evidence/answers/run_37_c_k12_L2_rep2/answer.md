@@ -1,0 +1,7 @@
+# What `solve` computes
+
+The entry point is a deterministic text normalizer, not a remote attestation call. The CLI passes its first argument to `expandSecondaryTreeImpl121mq` and prints the result as JSON (`original/program.js:1063`); the module exports the same function as `solve` (`original/program.js:1113`). The Python port covers string inputs, the CLI's input domain.
+
+In order, it collapses and trims ASCII spaces, rewrites `->` to `:` and `<-` to `=`, and converts surrounding brackets to a `tag:` prefix. It then rewrites digit-only tokens as `#` followed by the number without leading zeroes, caps identical lowercase ASCII runs at two, and swaps the whole tokens `true` and `yes`. It removes all `!` and appends ` [bang]` once if any occurred, reverses the suffix of tokens starting with `~`, collapses slash runs, lowercases ASCII letters after the first `@` in each token, repeatedly removes `()`, and trims ASCII spaces again. Empty output becomes `<empty>`; output longer than 48 UTF-16 code units becomes the first 45 units plus `...`.
+
+REA's JavaScript application analysis timed out. As a fallback, I traced the exported body (`original/program.js:645`), evaluated the obfuscated bounds and logged the decoded literals in an isolated Node VM. For string inputs, the input-dependent seed changes only bits 8 and above; the guards on the active path and the literal decoder use the low bits or the fixed outcomes of their opaque predicates. The Python port matched all 1,012 differential cases, including Unicode reversal and truncation boundaries.

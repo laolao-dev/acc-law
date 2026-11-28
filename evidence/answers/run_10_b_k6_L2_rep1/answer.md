@@ -1,0 +1,5 @@
+`solve` is a six-state weighted state machine. It starts at state `0` with count `0`, converts its input to a JavaScript string, and processes lowercase `a`, `b`, and `c` in order. Each matching character chooses a new state and adds a signed delta; every other character leaves both values unchanged. It returns `{"state": ..., "count": ...}`. For example, `abc` follows `0 → 1 → 3 → 2` with deltas `+1, 0, −1`, so it returns `{"state": 2, "count": 0}`.
+
+The CLI call at `original/program.js:890` and the export at `original/program.js:940` point to the same function. Its switch at `original/program.js:645` supplies the transition table. The ring-buffer update before the loop does not feed into the result. The seed is odd, and the input only changes bits 8 and above, so the squared-seed guard cannot pass.
+
+REA's static application analysis timed out. As a fallback, I traced the shipped source and compared the Python port against the extracted JavaScript function in a VM without running the module entry point. All 1,100 cases matched, including every `abc` string through length six and checks for ignored characters and input coercion.

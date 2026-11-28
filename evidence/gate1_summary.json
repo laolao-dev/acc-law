@@ -1,0 +1,404 @@
+{
+  "baseline_runs": [
+    11090,
+    11090,
+    11090
+  ],
+  "baseline_median_input_tokens": 11090,
+  "smoke_run_summary": {
+    "prog_id": "a_k1",
+    "tier": "L0",
+    "input_tokens": 120600,
+    "equiv_score": "220/220"
+  },
+  "total_scheduled_formal_runs": 72,
+  "excluded_infra_failed_count": 2,
+  "evaluated_non_infra_runs": 70,
+  "primary_valid_runs": 70,
+  "timeouts_count": 0,
+  "equiv_passed_count": 70,
+  "executed_program_count": 30,
+  "escaped_target_dir_count": 0,
+  "infra_failed_summary": {
+    "criterion": "JSONL error/item or stderr contains 429 or 'Too Many Requests' -> INFRA_FAILED (timed_out=False)",
+    "initial_infra_failed_count": 10,
+    "initial_infra_failed_cells": [
+      {
+        "schedule_order": 41,
+        "prog_id": "a_k3",
+        "family": "A",
+        "k": 3,
+        "tier": "L2",
+        "replicate": 1,
+        "initial_jsonl_name": "20261128T074339424917+0000_r41_a_k3_L2_rep1.jsonl",
+        "initial_started_at": "2026-11-28T07:43:39+00:00"
+      },
+      {
+        "schedule_order": 42,
+        "prog_id": "a_k12",
+        "family": "A",
+        "k": 12,
+        "tier": "L1",
+        "replicate": 2,
+        "initial_jsonl_name": "20261128T075840479955+0000_r42_a_k12_L1_rep2.jsonl",
+        "initial_started_at": "2026-11-28T07:58:40+00:00"
+      },
+      {
+        "schedule_order": 43,
+        "prog_id": "b_k6",
+        "family": "B",
+        "k": 6,
+        "tier": "L1",
+        "replicate": 2,
+        "initial_jsonl_name": "20261128T081341348011+0000_r43_b_k6_L1_rep2.jsonl",
+        "initial_started_at": "2026-11-28T08:13:41+00:00"
+      },
+      {
+        "schedule_order": 44,
+        "prog_id": "b_k12",
+        "family": "B",
+        "k": 12,
+        "tier": "L1",
+        "replicate": 1,
+        "initial_jsonl_name": "20261128T082842344806+0000_r44_b_k12_L1_rep1.jsonl",
+        "initial_started_at": "2026-11-28T08:28:42+00:00"
+      },
+      {
+        "schedule_order": 45,
+        "prog_id": "c_k1",
+        "family": "C",
+        "k": 1,
+        "tier": "L2",
+        "replicate": 1,
+        "initial_jsonl_name": "20261128T084343316178+0000_r45_c_k1_L2_rep1.jsonl",
+        "initial_started_at": "2026-11-28T08:43:43+00:00"
+      },
+      {
+        "schedule_order": 46,
+        "prog_id": "b_k1",
+        "family": "B",
+        "k": 1,
+        "tier": "L1",
+        "replicate": 1,
+        "initial_jsonl_name": "20261128T085844263881+0000_r46_b_k1_L1_rep1.jsonl",
+        "initial_started_at": "2026-11-28T08:58:44+00:00"
+      },
+      {
+        "schedule_order": 47,
+        "prog_id": "c_k3",
+        "family": "C",
+        "k": 3,
+        "tier": "L2",
+        "replicate": 2,
+        "initial_jsonl_name": "20261128T091345222204+0000_r47_c_k3_L2_rep2.jsonl",
+        "initial_started_at": "2026-11-28T09:13:45+00:00"
+      },
+      {
+        "schedule_order": 48,
+        "prog_id": "c_k12",
+        "family": "C",
+        "k": 12,
+        "tier": "L2",
+        "replicate": 1,
+        "initial_jsonl_name": "20261128T092846183375+0000_r48_c_k12_L2_rep1.jsonl",
+        "initial_started_at": "2026-11-28T09:28:46+00:00"
+      },
+      {
+        "schedule_order": 49,
+        "prog_id": "c_k6",
+        "family": "C",
+        "k": 6,
+        "tier": "L2",
+        "replicate": 1,
+        "initial_jsonl_name": "20261128T094347137196+0000_r49_c_k6_L2_rep1.jsonl",
+        "initial_started_at": "2026-11-28T09:43:47+00:00"
+      },
+      {
+        "schedule_order": 50,
+        "prog_id": "b_k3",
+        "family": "B",
+        "k": 3,
+        "tier": "L1",
+        "replicate": 2,
+        "initial_jsonl_name": "20261128T095848077222+0000_r50_b_k3_L1_rep2.jsonl",
+        "initial_started_at": "2026-11-28T09:58:48+00:00"
+      }
+    ],
+    "rerun_records": [
+      {
+        "schedule_order": 41,
+        "prog_id": "a_k3",
+        "tier": "L2",
+        "replicate": 1,
+        "attempts": 1,
+        "final_run_status": "VALID",
+        "input_tokens": 444281,
+        "output_tokens": 3114,
+        "elapsed_sec": 404.435,
+        "equiv_passed": true,
+        "equiv_score": "220/220",
+        "jsonl_name": "20261128T113149659428+0000_rerun_r41_a_k3_L2_rep1_a0.jsonl"
+      },
+      {
+        "schedule_order": 42,
+        "prog_id": "a_k12",
+        "tier": "L1",
+        "replicate": 2,
+        "attempts": 1,
+        "final_run_status": "VALID",
+        "input_tokens": 498993,
+        "output_tokens": 3935,
+        "elapsed_sec": 130.979,
+        "equiv_passed": true,
+        "equiv_score": "220/220",
+        "jsonl_name": "20261128T113834851168+0000_rerun_r42_a_k12_L1_rep2_a0.jsonl"
+      },
+      {
+        "schedule_order": 43,
+        "prog_id": "b_k6",
+        "tier": "L1",
+        "replicate": 2,
+        "attempts": 1,
+        "final_run_status": "VALID",
+        "input_tokens": 521404,
+        "output_tokens": 3965,
+        "elapsed_sec": 130.538,
+        "equiv_passed": true,
+        "equiv_score": "220/220",
+        "jsonl_name": "20261128T114046526964+0000_rerun_r43_b_k6_L1_rep2_a0.jsonl"
+      },
+      {
+        "schedule_order": 44,
+        "prog_id": "b_k12",
+        "tier": "L1",
+        "replicate": 1,
+        "attempts": 1,
+        "final_run_status": "VALID",
+        "input_tokens": 609661,
+        "output_tokens": 5101,
+        "elapsed_sec": 165.065,
+        "equiv_passed": true,
+        "equiv_score": "220/220",
+        "jsonl_name": "20261128T114257828989+0000_rerun_r44_b_k12_L1_rep1_a0.jsonl"
+      },
+      {
+        "schedule_order": 45,
+        "prog_id": "c_k1",
+        "tier": "L2",
+        "replicate": 1,
+        "attempts": 1,
+        "final_run_status": "VALID",
+        "input_tokens": 437553,
+        "output_tokens": 2459,
+        "elapsed_sec": 396.573,
+        "equiv_passed": true,
+        "equiv_score": "220/220",
+        "jsonl_name": "20261128T114543622000+0000_rerun_r45_c_k1_L2_rep1_a0.jsonl"
+      },
+      {
+        "schedule_order": 46,
+        "prog_id": "b_k1",
+        "tier": "L1",
+        "replicate": 1,
+        "attempts": 1,
+        "final_run_status": "VALID",
+        "input_tokens": 360341,
+        "output_tokens": 2481,
+        "elapsed_sec": 96.538,
+        "equiv_passed": true,
+        "equiv_score": "220/220",
+        "jsonl_name": "20261128T115220942552+0000_rerun_r46_b_k1_L1_rep1_a0.jsonl"
+      },
+      {
+        "schedule_order": 47,
+        "prog_id": "c_k3",
+        "tier": "L2",
+        "replicate": 2,
+        "attempts": 1,
+        "final_run_status": "VALID",
+        "input_tokens": 440155,
+        "output_tokens": 3062,
+        "elapsed_sec": 412.339,
+        "equiv_passed": true,
+        "equiv_score": "220/220",
+        "jsonl_name": "20261128T115358220971+0000_rerun_r47_c_k3_L2_rep2_a0.jsonl"
+      },
+      {
+        "schedule_order": 48,
+        "prog_id": "c_k12",
+        "tier": "L2",
+        "replicate": 1,
+        "attempts": 1,
+        "final_run_status": "VALID",
+        "input_tokens": 855929,
+        "output_tokens": 5864,
+        "elapsed_sec": 550.524,
+        "equiv_passed": true,
+        "equiv_score": "220/220",
+        "jsonl_name": "20261128T120051331366+0000_rerun_r48_c_k12_L2_rep1_a0.jsonl"
+      }
+    ],
+    "remaining_unrecovered_cells": [
+      {
+        "schedule_order": 49,
+        "prog_id": "c_k6",
+        "tier": "L2",
+        "replicate": 1
+      },
+      {
+        "schedule_order": 50,
+        "prog_id": "b_k3",
+        "tier": "L1",
+        "replicate": 2
+      }
+    ],
+    "recovered_count": 8
+  },
+  "spearman_rho": {
+    "k": {
+      "rho": 0.2684,
+      "p_value": 0.024654166431492378
+    },
+    "tier": {
+      "rho": 0.6705,
+      "p_value": 2.1544324549622928e-10
+    },
+    "bytes": {
+      "rho": 0.7298,
+      "p_value": 7.643650762493433e-13
+    },
+    "cyclomatic_complexity": {
+      "rho": 0.7222,
+      "p_value": 1.7099932852182244e-12
+    }
+  },
+  "standardized_ols": {
+    "n": 70,
+    "df_resid": 66,
+    "r_squared": 0.8478,
+    "adj_r_squared": 0.8409,
+    "t_crit_95": 1.9966,
+    "vifs": {
+      "log_k": 1.08,
+      "tier": 6.454,
+      "log_bytes": 6.523
+    },
+    "coefficients": {
+      "intercept": {
+        "beta": -0.0,
+        "se": 0.0477,
+        "ci95_low": -0.0952,
+        "ci95_high": 0.0952,
+        "t_stat": -0.0,
+        "p_value": 0.9999999999999991
+      },
+      "log_k": {
+        "beta": 0.0537,
+        "se": 0.0499,
+        "ci95_low": -0.0459,
+        "ci95_high": 0.1533,
+        "t_stat": 1.0762,
+        "p_value": 0.2857739752653454
+      },
+      "tier": {
+        "beta": -0.1943,
+        "se": 0.122,
+        "ci95_low": -0.4379,
+        "ci95_high": 0.0493,
+        "t_stat": -1.5927,
+        "p_value": 0.11599524153742008
+      },
+      "log_bytes": {
+        "beta": 1.0866,
+        "se": 0.1226,
+        "ci95_low": 0.8417,
+        "ci95_high": 1.3314,
+        "t_stat": 8.8601,
+        "p_value": 7.708905202097385e-13
+      }
+    },
+    "diff_log_k_minus_tier_se": 0.1195
+  },
+  "decision": {
+    "verdict": "INCONCLUSIVE",
+    "reason": "beta_log_k (0.0537) > beta_tier (-0.1943), but 95% CIs overlap ([-0.0459, 0.1533] vs [-0.4379, 0.0493]); need 62 additional runs (total n=132) for non-overlapping 95% CIs at current effect size",
+    "ci_overlap": true,
+    "additional_samples_needed": 62,
+    "total_samples_needed": 132
+  },
+  "multipliers_by_k": {
+    "1": {
+      "L0_median_net": 126532.0,
+      "L1_median_net": 365146.0,
+      "L2_median_net": 354087.0,
+      "L0_multiplier": 1.0,
+      "L1_multiplier": 2.89,
+      "L2_multiplier": 2.8
+    },
+    "3": {
+      "L0_median_net": 147082.5,
+      "L1_median_net": 358638.0,
+      "L2_median_net": 414646.0,
+      "L0_multiplier": 1.0,
+      "L1_multiplier": 2.44,
+      "L2_multiplier": 2.82
+    },
+    "6": {
+      "L0_median_net": 145244.5,
+      "L1_median_net": 482919.5,
+      "L2_median_net": 416130.0,
+      "L0_multiplier": 1.0,
+      "L1_multiplier": 3.32,
+      "L2_multiplier": 2.87
+    },
+    "12": {
+      "L0_median_net": 133583.0,
+      "L1_median_net": 564516.5,
+      "L2_median_net": 475380.5,
+      "L0_multiplier": 1.0,
+      "L1_multiplier": 4.23,
+      "L2_multiplier": 3.56
+    }
+  },
+  "tier_summary": {
+    "L0": {
+      "scheduled_runs": 24,
+      "excluded_infra_failed": 0,
+      "evaluated_runs": 24,
+      "valid_runs": 24,
+      "timeouts": 0,
+      "equiv_passed": 24,
+      "executed_program_count": 0,
+      "median_net_input_tokens": 141279.0
+    },
+    "L1": {
+      "scheduled_runs": 24,
+      "excluded_infra_failed": 1,
+      "evaluated_runs": 23,
+      "valid_runs": 23,
+      "timeouts": 0,
+      "equiv_passed": 23,
+      "executed_program_count": 23,
+      "median_net_input_tokens": 467176.0
+    },
+    "L2": {
+      "scheduled_runs": 24,
+      "excluded_infra_failed": 1,
+      "evaluated_runs": 23,
+      "valid_runs": 23,
+      "timeouts": 0,
+      "equiv_passed": 23,
+      "executed_program_count": 7,
+      "median_net_input_tokens": 416564.0
+    }
+  },
+  "sensitivity_equiv_only": null,
+  "totals": {
+    "cumulative_input_tokens_all": 25781850,
+    "cumulative_output_tokens_all": 221552,
+    "formal_only_input_tokens": 25627980,
+    "formal_only_output_tokens": 219588,
+    "cash_jpy": 0
+  },
+  "stop_place": "Stopped at 25M cap after cell #48/72 (c_k12 L2 rep1): cumulative input 25,781,850 >= 25,000,000; 2 INFRA_FAILED cell(s) unrerun"
+}

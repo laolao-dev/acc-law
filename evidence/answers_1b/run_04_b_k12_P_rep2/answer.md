@@ -1,0 +1,5 @@
+`solve(events)` runs a weighted 12-state machine. It starts with state and count both zero, converts `events` with JavaScript's `String`, and processes the result left to right. Each lowercase `a`, `b`, or `c` selects a next state and a signed count adjustment based on the current state. Other characters do nothing. It returns both final values.
+
+REA's `analyze_javascript_application` parsed `original/program.js` without executing it (summary evidence `ev_cbb66f63c039b46686ed7a2cb9788db1ab42e368c3ea563f8c497480196201a6`). Direct inspection confirms that the CLI calls the same `solve` that the module exports (`original/program.js:185`), and that the switch supplies the transition table. For example, from state zero `c` moves to state 11 and subtracts one; a subsequent `a` returns to state zero and adds 12, so `ca` returns `{"state": 0, "count": 11}`.
+
+The Python port supports strings and JSON-like values. Its coercion preserves the `a`, `b`, and `c` characters that matter to the machine rather than reproducing irrelevant text such as numeric formatting.

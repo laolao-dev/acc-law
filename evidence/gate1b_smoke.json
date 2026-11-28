@@ -1,0 +1,32 @@
+{
+  "prereg_1b_commit": "0647f0a96c645e68985e7dfe0a22e6baf8bae935",
+  "reused_gate1_baseline_median": 11090,
+  "smoke_run": {
+    "prog_id": "a_k3",
+    "tier": "P",
+    "jsonl_name": "20261128T123705044275+0000_smoke1b_a_k3_P.jsonl",
+    "equiv_passed": true,
+    "equiv_score": "220/220",
+    "started_at": "2026-11-28T12:37:05+00:00",
+    "input_tokens": 229012,
+    "cached_input_tokens": 193664,
+    "output_tokens": 2346,
+    "completed_turns": 1,
+    "elapsed_sec": 86.66,
+    "exit_code": 0,
+    "run_status": "VALID",
+    "timed_out": false,
+    "valid": true,
+    "invalid_reason": "",
+    "tool_calls": 5,
+    "mcp_calls": 1,
+    "rea_calls": 1,
+    "rea_failed": 0,
+    "shell_commands": 4,
+    "executed_program": false,
+    "read_source_directly": true,
+    "escaped_target_dir": false,
+    "answer_exists": true
+  },
+  "smoke_passed": true
+}
